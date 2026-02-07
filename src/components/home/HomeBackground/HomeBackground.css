@@ -1,0 +1,40 @@
+.home-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.hb-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.8;
+}
+.hb-orb-1 { width: 620px; height: 620px; left: -150px; top: -120px; background: radial-gradient(circle at 30% 30%, rgba(99,102,241,0.45), transparent 40%)}
+.hb-orb-2 { width: 520px; height: 520px; right: -120px; bottom: -80px; background: radial-gradient(circle at 70% 70%, rgba(99,102,241,0.35), transparent 40%)}
+.hb-orb-3 { width: 420px; height: 420px; left: 10%; bottom: -120px; background: radial-gradient(circle at 50% 50%, rgba(79,70,229,0.32), transparent 40%)}
+
+.hb-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(99,102,241,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(99,102,241,0.08) 1px, transparent 1px);
+  background-size: 80px 80px;
+  opacity: 0.04;
+}
+
+.hb-dot {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(99,102,241,0.7);
+  opacity: 0.2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-bg * { animation: none !important; transition: none !important }
+}

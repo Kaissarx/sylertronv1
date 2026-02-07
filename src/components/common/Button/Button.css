@@ -1,0 +1,12 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+}
+
+.btn--loading { opacity: 0.7; pointer-events: none }
+
+/* allow custom background/text utilities from Tailwind to apply */

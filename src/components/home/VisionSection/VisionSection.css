@@ -1,0 +1,5 @@
+.vision {
+  position: relative;
+}
+.vision .bg-circle { position: absolute }
+.vision .content { position: relative; z-index: 10 }

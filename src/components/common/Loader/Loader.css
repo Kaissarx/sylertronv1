@@ -1,0 +1,2 @@
+.loader { display:flex; align-items:center; justify-content:center }
+.loader svg { color: var(--brand-600) }

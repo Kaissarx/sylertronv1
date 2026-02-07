@@ -1,0 +1,166 @@
+/* Import Google Fonts FIRST - must come before everything */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== Base & Global Styles ===== */
+@layer base {
+  /* Smooth scrolling for entire page */
+  html {
+    @apply scroll-smooth;
+    scroll-behavior: smooth;
+  }
+
+  /* Enhance text rendering for better clarity */
+  body {
+    @apply bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100 antialiased;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Typography hierarchy with smooth line height */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold tracking-tight;
+  }
+
+  h1 {
+    @apply text-5xl sm:text-6xl leading-tight;
+  }
+
+  h2 {
+    @apply text-3xl sm:text-4xl leading-snug;
+  }
+
+  h3 {
+    @apply text-2xl sm:text-3xl leading-snug;
+  }
+
+  h4 {
+    @apply text-xl sm:text-2xl leading-relaxed;
+  }
+
+  h5 {
+    @apply text-lg sm:text-xl leading-relaxed;
+  }
+
+  h6 {
+    @apply text-base sm:text-lg leading-relaxed;
+  }
+
+  p {
+    @apply leading-relaxed text-gray-600 dark:text-gray-300;
+  }
+
+  a {
+    @apply transition-colors duration-sm ease-in-out;
+  }
+
+  button {
+    @apply transition-all duration-sm ease-in-out;
+  }
+
+  /* Better focus states for accessibility */
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand-500 ring-offset-2 dark:ring-offset-gray-900 rounded;
+  }
+
+  /* Smooth transitions for all inputs */
+  input,
+  textarea,
+  select {
+    @apply transition-all duration-sm ease-in-out;
+  }
+
+  /* Improve selection styling */
+  ::selection {
+    @apply bg-brand-500 text-white;
+  }
+
+  ::-moz-selection {
+    @apply bg-brand-500 text-white;
+  }
+}
+
+/* ===== Layout Components ===== */
+@layer components {
+  /* Main content container with responsive padding */
+  .container-content {
+    @apply mx-auto w-full max-w-content px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Narrow container for forms and text blocks */
+  .container-narrow {
+    @apply mx-auto w-full max-w-narrow px-4 sm:px-6;
+  }
+
+  /* Section padding with smooth vertical rhythm */
+  .section-pad {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  /* Page title with consistent styling */
+  .page-title {
+    @apply text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl;
+  }
+
+  /* Section title with consistent styling */
+  .section-title {
+    @apply text-2xl font-semibold sm:text-3xl;
+  }
+
+  /* Smooth card hover effects */
+  .card-hover {
+    @apply transition-all duration-lg ease-smooth hover:shadow-lg;
+  }
+
+  /* Smooth interactive element */
+  .interactive {
+    @apply transition-all duration-md ease-in-out;
+  }
+
+  /* Fade in animation class */
+  .fade-in {
+    @apply animate-fade-in;
+  }
+
+  /* Slide up animation class */
+  .slide-up {
+    @apply animate-slide-up;
+  }
+}
+
+/* ===== Smooth Scrolling Enhancement ===== */
+/* Add smooth scrolling for internal links */
+@supports (scroll-behavior: smooth) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Better scroll shadow for sticky elements */
+.scroll-shadow {
+  @apply transition-shadow duration-lg ease-in-out;
+}
+
+/* Reduce motion for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    @apply !duration-75 !animate-none;
+    animation: none !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
